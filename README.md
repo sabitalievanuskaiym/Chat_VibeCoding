@@ -8,7 +8,7 @@ A small full-stack chat application built for a final exam / portfolio piece: **
 
 | Item            | Link                                      |
 | --------------- | ----------------------------------------- |
-| **Live app**    | `YOUR_LIVE_URL_HERE` (e.g. Render/Railway) |
+| **Live app**    | `https://chat-vibecoding.onrender.com/` (e.g. Render/Railway) |
 | **Demo video**  | `YOUR_YOUTUBE_URL_HERE`                    |
 
 Replace the placeholders after you deploy and upload your walkthrough.
