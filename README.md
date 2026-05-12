@@ -9,7 +9,7 @@ A small full-stack chat application built for a final exam / portfolio piece: **
 | Item            | Link                                      |
 | --------------- | ----------------------------------------- |
 | **Live app**    | `https://chat-vibecoding.onrender.com/` (e.g. Render/Railway) |
-| **Demo video**  | `YOUR_YOUTUBE_URL_HERE`                    |
+| **Demo video**  | `https://youtu.be/UmbPWvlBTqY`                    |
 
 Replace the placeholders after you deploy and upload your walkthrough.
 
